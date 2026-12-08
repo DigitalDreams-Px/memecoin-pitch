@@ -6,6 +6,9 @@ to entry.txt in the output directory.
 
 import os
 
+# Output: entry.txt in $MAKEFUN_OUTPUT_DIR (default /output).
+# Deterministic: writes the same single line on every run.
+
 LINE = "PLACEBO: clinically proven to do absolutely nothing, yet holders report feeling 100x richer."
 
 
